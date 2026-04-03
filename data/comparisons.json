@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "category": "Cardiology",
+    "question": "What are the classic symptoms of acute myocardial infarction?",
+    "reference_answer": "Classic symptoms include substernal chest pain or pressure (often described as squeezing or heaviness), radiation to the left arm, jaw, or back, diaphoresis, dyspnea, nausea, and lightheadedness. Atypical presentations are common in women, elderly, and diabetic patients.",
+    "base_model_answer": "A myocardial infarction is a serious cardiac event. It involves the heart and can be life-threatening. Patients should seek immediate medical attention if they suspect they are having a heart attack. Treatment options include medications and surgical interventions.",
+    "finetuned_answer": "Acute myocardial infarction classically presents with substernal chest pain or pressure that may radiate to the left arm, jaw, or back. Associated symptoms include diaphoresis (sweating), dyspnea (shortness of breath), nausea, and lightheadedness. Atypical presentations are more common in women, elderly patients, and those with diabetes.",
+    "base_model_scores": {"bleu": 0.08, "rouge_l": 0.15},
+    "finetuned_scores": {"bleu": 0.52, "rouge_l": 0.68}
+  },
+  {
+    "id": 2,
+    "category": "Pharmacology",
+    "question": "What is the mechanism of action of metformin?",
+    "reference_answer": "Metformin primarily decreases hepatic glucose production and increases insulin sensitivity in peripheral tissues. It activates AMP-activated protein kinase (AMPK), reduces intestinal absorption of glucose, and improves glucose uptake and utilization.",
+    "base_model_answer": "Metformin is a medication used to treat type 2 diabetes. It helps lower blood sugar levels. It is commonly prescribed and has been available for many years. Side effects may include gastrointestinal issues.",
+    "finetuned_answer": "Metformin acts primarily by decreasing hepatic glucose production through activation of AMP-activated protein kinase (AMPK). It also increases insulin sensitivity in peripheral tissues, particularly skeletal muscle, and reduces intestinal absorption of glucose. It does not stimulate insulin secretion, so it rarely causes hypoglycemia when used as monotherapy.",
+    "base_model_scores": {"bleu": 0.05, "rouge_l": 0.12},
+    "finetuned_scores": {"bleu": 0.41, "rouge_l": 0.58}
+  },
+  {
+    "id": 3,
+    "category": "Neurology",
+    "question": "What are the distinguishing features of upper motor neuron vs lower motor neuron lesions?",
+    "reference_answer": "Upper motor neuron (UMN) lesions cause spastic paralysis, hyperreflexia, positive Babinski sign, and no significant muscle atrophy. Lower motor neuron (LMN) lesions cause flaccid paralysis, hyporeflexia or areflexia, fasciculations, and significant muscle atrophy.",
+    "base_model_answer": "Motor neuron lesions affect the nervous system. There are different types of motor neurons in the body. Upper and lower motor neurons have different functions. A neurologist can help diagnose motor neuron diseases.",
+    "finetuned_answer": "Upper motor neuron (UMN) lesions present with spastic paralysis, hyperreflexia, increased muscle tone, a positive Babinski sign, and minimal muscle atrophy. Lower motor neuron (LMN) lesions present with flaccid paralysis, hyporeflexia or areflexia, decreased muscle tone, fasciculations, and significant muscle atrophy and wasting.",
+    "base_model_scores": {"bleu": 0.03, "rouge_l": 0.09},
+    "finetuned_scores": {"bleu": 0.55, "rouge_l": 0.71}
+  },
+  {
+    "id": 4,
+    "category": "Pathology",
+    "question": "What is the pathophysiology of Hashimoto's thyroiditis?",
+    "reference_answer": "Hashimoto's thyroiditis is an autoimmune disorder where T-lymphocytes and antibodies (anti-TPO, anti-thyroglobulin) attack thyroid tissue, leading to chronic inflammation, follicular destruction, and progressive hypothyroidism. It is the most common cause of hypothyroidism in iodine-sufficient areas.",
+    "base_model_answer": "Hashimoto's thyroiditis is a condition affecting the thyroid gland. It is named after the Japanese physician who first described it. The thyroid is a butterfly-shaped gland in the neck that produces hormones important for metabolism.",
+    "finetuned_answer": "Hashimoto's thyroiditis is an autoimmune disorder characterized by lymphocytic infiltration of the thyroid gland. Anti-thyroid peroxidase (anti-TPO) and anti-thyroglobulin antibodies mediate destruction of thyroid follicular cells, leading to progressive fibrosis and hypothyroidism. It is the most common cause of hypothyroidism in iodine-sufficient regions.",
+    "base_model_scores": {"bleu": 0.04, "rouge_l": 0.10},
+    "finetuned_scores": {"bleu": 0.48, "rouge_l": 0.62}
+  },
+  {
+    "id": 5,
+    "category": "Anatomy",
+    "question": "What structures pass through the foramen magnum?",
+    "reference_answer": "The foramen magnum transmits the medulla oblongata (brainstem-spinal cord junction), vertebral arteries, anterior and posterior spinal arteries, the spinal accessory nerve (CN XI ascending portion), and the tectorial membrane.",
+    "base_model_answer": "The foramen magnum is a large opening at the base of the skull. It is an important anatomical landmark. The skull has many foramina that allow various structures to pass through. The foramen magnum is the largest of these openings.",
+    "finetuned_answer": "The foramen magnum transmits the medulla oblongata (the continuation of the brainstem into the spinal cord), the vertebral arteries, the anterior and posterior spinal arteries, the spinal accessory nerve (CN XI), and the meninges. It is the largest foramen of the skull, located in the occipital bone.",
+    "base_model_scores": {"bleu": 0.06, "rouge_l": 0.11},
+    "finetuned_scores": {"bleu": 0.46, "rouge_l": 0.59}
+  },
+  {
+    "id": 6,
+    "category": "Physiology",
+    "question": "Explain the Frank-Starling mechanism of the heart.",
+    "reference_answer": "The Frank-Starling mechanism states that the stroke volume of the heart increases in response to increased ventricular filling (preload). Greater end-diastolic volume stretches cardiac myocytes, optimizing actin-myosin overlap and increasing the force of contraction.",
+    "base_model_answer": "The Frank-Starling mechanism is a concept in cardiac physiology. It was described by Otto Frank and Ernest Starling. It relates to how the heart pumps blood. It is an important concept for medical students to understand.",
+    "finetuned_answer": "The Frank-Starling mechanism describes the intrinsic ability of the heart to adjust its stroke volume based on venous return. As end-diastolic volume (preload) increases, myocardial fibers are stretched, optimizing the overlap between actin and myosin filaments. This results in a more forceful contraction and increased stroke volume, up to a physiological limit.",
+    "base_model_scores": {"bleu": 0.07, "rouge_l": 0.14},
+    "finetuned_scores": {"bleu": 0.44, "rouge_l": 0.61}
+  },
+  {
+    "id": 7,
+    "category": "Microbiology",
+    "question": "What are the virulence factors of Staphylococcus aureus?",
+    "reference_answer": "S. aureus virulence factors include protein A (binds IgG Fc, prevents opsonization), coagulase (fibrin clot formation), hemolysins (alpha-toxin causes cell lysis), Panton-Valentine leukocidin (PVL, destroys WBCs), toxic shock syndrome toxin-1 (TSST-1, superantigen), and exfoliative toxins (cause scalded skin syndrome).",
+    "base_model_answer": "Staphylococcus aureus is a gram-positive bacterium that can cause various infections. It is commonly found on the skin and in the nose. MRSA is a well-known antibiotic-resistant form. Treatment depends on the type of infection and antibiotic sensitivity.",
+    "finetuned_answer": "Key virulence factors of S. aureus include: protein A (binds IgG Fc region, inhibiting opsonization), coagulase (promotes fibrin clot formation for immune evasion), hemolysins including alpha-toxin (causes cell membrane pore formation), Panton-Valentine leukocidin (PVL, destroys neutrophils), TSST-1 (superantigen causing toxic shock syndrome), and exfoliative toxins (causing staphylococcal scalded skin syndrome).",
+    "base_model_scores": {"bleu": 0.04, "rouge_l": 0.08},
+    "finetuned_scores": {"bleu": 0.50, "rouge_l": 0.65}
+  },
+  {
+    "id": 8,
+    "category": "Biochemistry",
+    "question": "What is the role of the electron transport chain in cellular respiration?",
+    "reference_answer": "The electron transport chain (ETC) is the final stage of aerobic respiration, located in the inner mitochondrial membrane. NADH and FADH2 donate electrons to complexes I-IV, creating a proton gradient across the membrane. ATP synthase (Complex V) uses this gradient to generate approximately 34 ATP per glucose molecule via oxidative phosphorylation.",
+    "base_model_answer": "The electron transport chain is part of cellular respiration. Cells need energy to function, and the electron transport chain helps produce that energy. It is located in the mitochondria, which are often called the powerhouse of the cell.",
+    "finetuned_answer": "The electron transport chain (ETC) is located in the inner mitochondrial membrane and is the primary site of ATP production in aerobic respiration. Electrons from NADH and FADH2 are passed through complexes I-IV, driving proton (H+) pumping across the membrane. The resulting electrochemical gradient powers ATP synthase (Complex V) to produce approximately 34 ATP per glucose via oxidative phosphorylation. Oxygen serves as the final electron acceptor.",
+    "base_model_scores": {"bleu": 0.06, "rouge_l": 0.13},
+    "finetuned_scores": {"bleu": 0.47, "rouge_l": 0.63}
+  },
+  {
+    "id": 9,
+    "category": "Surgery",
+    "question": "What are the indications for emergent laparotomy?",
+    "reference_answer": "Emergent laparotomy is indicated for penetrating abdominal trauma with hemodynamic instability, blunt trauma with positive FAST and instability, peritonitis, free intraperitoneal air (perforated viscus), ruptured abdominal aortic aneurysm, and mesenteric ischemia with signs of bowel infarction.",
+    "base_model_answer": "A laparotomy is a surgical procedure that involves opening the abdomen. It can be performed for various reasons. Emergency surgery may be needed in certain situations. A surgeon will determine the best course of action based on the patient's condition.",
+    "finetuned_answer": "Indications for emergent laparotomy include: penetrating abdominal trauma with hemodynamic instability, blunt abdominal trauma with positive FAST exam and hemodynamic instability, signs of peritonitis on examination, pneumoperitoneum (free air suggesting viscus perforation), ruptured abdominal aortic aneurysm (AAA), and suspected mesenteric ischemia with signs of bowel necrosis.",
+    "base_model_scores": {"bleu": 0.05, "rouge_l": 0.10},
+    "finetuned_scores": {"bleu": 0.53, "rouge_l": 0.69}
+  },
+  {
+    "id": 10,
+    "category": "Internal Medicine",
+    "question": "What is the diagnostic criteria for diabetic ketoacidosis (DKA)?",
+    "reference_answer": "DKA is diagnosed by: blood glucose >250 mg/dL, arterial pH <7.3, serum bicarbonate <18 mEq/L, presence of ketonemia or ketonuria, and an elevated anion gap (>12). Severity is classified as mild, moderate, or severe based on pH and bicarbonate levels.",
+    "base_model_answer": "Diabetic ketoacidosis is a serious complication of diabetes. It occurs when the body produces high levels of ketones. It is more common in type 1 diabetes but can occur in type 2 diabetes as well. Patients with DKA need immediate medical treatment.",
+    "finetuned_answer": "Diabetic ketoacidosis (DKA) is diagnosed based on the triad of: hyperglycemia (blood glucose >250 mg/dL), metabolic acidosis (arterial pH <7.3, serum bicarbonate <18 mEq/L), and ketosis (ketonemia or ketonuria). An elevated anion gap (>12) is typically present. DKA severity is classified as mild (pH 7.25-7.30), moderate (pH 7.00-7.24), or severe (pH <7.00).",
+    "base_model_scores": {"bleu": 0.06, "rouge_l": 0.12},
+    "finetuned_scores": {"bleu": 0.51, "rouge_l": 0.66}
+  },
+  {
+    "id": 11,
+    "category": "Pharmacology",
+    "question": "What are the side effects of ACE inhibitors?",
+    "reference_answer": "Common side effects include dry cough (due to bradykinin accumulation), hyperkalemia, hypotension (especially first dose), angioedema (rare but serious), and acute kidney injury (especially in bilateral renal artery stenosis). ACE inhibitors are contraindicated in pregnancy due to teratogenicity.",
+    "base_model_answer": "ACE inhibitors are a class of medications used to treat high blood pressure. They work by inhibiting the angiotensin-converting enzyme. Like all medications, they can have side effects. It's important to discuss potential side effects with your doctor.",
+    "finetuned_answer": "ACE inhibitor side effects include: dry cough (most common, due to bradykinin accumulation), hyperkalemia (impaired aldosterone secretion), first-dose hypotension, angioedema (rare but potentially life-threatening), and acute kidney injury (particularly in bilateral renal artery stenosis). They are teratogenic and contraindicated in pregnancy (risk of renal agenesis and oligohydramnios).",
+    "base_model_scores": {"bleu": 0.04, "rouge_l": 0.09},
+    "finetuned_scores": {"bleu": 0.49, "rouge_l": 0.64}
+  },
+  {
+    "id": 12,
+    "category": "Pediatrics",
+    "question": "What are the stages of Kawasaki disease?",
+    "reference_answer": "Kawasaki disease has three stages: Acute (days 1-11): high fever, conjunctivitis, rash, strawberry tongue, cervical lymphadenopathy, extremity changes. Subacute (days 11-25): desquamation of fingers/toes, thrombocytosis, coronary artery aneurysms may develop. Convalescent (days 25-60): resolution of symptoms, ESR normalizes.",
+    "base_model_answer": "Kawasaki disease is a condition that affects children. It was first described by Dr. Tomisaku Kawasaki. It involves inflammation of blood vessels. Early diagnosis and treatment are important to prevent complications.",
+    "finetuned_answer": "Kawasaki disease progresses through three stages: (1) Acute phase (days 1-11): high spiking fever lasting >5 days, bilateral nonexudative conjunctivitis, polymorphous rash, oral changes (strawberry tongue, lip fissures), cervical lymphadenopathy, and extremity erythema/edema. (2) Subacute phase (days 11-25): periungual desquamation, thrombocytosis, and highest risk for coronary artery aneurysm formation. (3) Convalescent phase (days 25-60): clinical resolution, lab values normalize.",
+    "base_model_scores": {"bleu": 0.03, "rouge_l": 0.08},
+    "finetuned_scores": {"bleu": 0.45, "rouge_l": 0.60}
+  }
+]

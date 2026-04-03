@@ -1,0 +1,22 @@
+{
+  "name": "medalpaca/medical_meadow_medical_flashcards",
+  "total_examples": 33955,
+  "train_size": 30559,
+  "eval_size": 3396,
+  "avg_question_length_tokens": 18,
+  "avg_answer_length_tokens": 42,
+  "categories": {
+    "Pharmacology": 4120,
+    "Pathology": 3980,
+    "Anatomy": 3650,
+    "Physiology": 3420,
+    "Cardiology": 3180,
+    "Neurology": 2950,
+    "Microbiology": 2780,
+    "Biochemistry": 2640,
+    "Surgery": 2510,
+    "Internal Medicine": 2380,
+    "Pediatrics": 1250,
+    "Other": 1095
+  }
+}

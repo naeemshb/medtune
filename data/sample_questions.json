@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "category": "Cardiology",
+    "question": "What is the difference between stable and unstable angina?",
+    "finetuned_answer": "Stable angina is predictable chest pain that occurs with exertion or stress and is relieved by rest or nitroglycerin. It results from a fixed atherosclerotic plaque causing >70% coronary stenosis. Unstable angina is unpredictable, occurs at rest or with minimal exertion, and represents an acute coronary syndrome (ACS). It is caused by plaque rupture with partial thrombosis and carries a high risk of progression to myocardial infarction."
+  },
+  {
+    "id": 2,
+    "category": "Pharmacology",
+    "question": "How do beta-blockers work in heart failure?",
+    "finetuned_answer": "Beta-blockers in heart failure work by blocking the detrimental effects of chronic sympathetic activation. They reduce heart rate (decreasing myocardial oxygen demand), decrease myocardial remodeling, and improve left ventricular ejection fraction over time. Carvedilol, metoprolol succinate, and bisoprolol are the three evidence-based beta-blockers shown to reduce mortality in HFrEF. They must be started at low doses and titrated slowly to avoid acute decompensation."
+  },
+  {
+    "id": 3,
+    "category": "Neurology",
+    "question": "What is the Glasgow Coma Scale and how is it scored?",
+    "finetuned_answer": "The Glasgow Coma Scale (GCS) assesses level of consciousness using three components: Eye opening (E1-4): spontaneous=4, to voice=3, to pain=2, none=1. Verbal response (V1-5): oriented=5, confused=4, inappropriate words=3, incomprehensible sounds=2, none=1. Motor response (M1-6): obeys commands=6, localizes pain=5, withdraws=4, abnormal flexion=3, extension=2, none=1. Total score ranges from 3 (deep coma) to 15 (fully alert). Scores <=8 generally indicate severe brain injury requiring intubation."
+  },
+  {
+    "id": 4,
+    "category": "Pathology",
+    "question": "What are the differences between benign and malignant tumors?",
+    "finetuned_answer": "Benign tumors are well-differentiated, encapsulated, slow-growing, and do not metastasize. They show a low mitotic rate and resemble the tissue of origin. Malignant tumors (cancers) are poorly differentiated, invasive, fast-growing, and can metastasize via lymphatic or hematogenous routes. They exhibit a high mitotic rate, nuclear pleomorphism, anaplasia, and can invade surrounding tissues and basement membranes."
+  },
+  {
+    "id": 5,
+    "category": "Anatomy",
+    "question": "What are the branches of the external carotid artery?",
+    "finetuned_answer": "The external carotid artery has eight branches, remembered by the mnemonic 'Some Anatomists Like Freaking Out Poor Medical Students': Superior thyroid artery, Ascending pharyngeal artery, Lingual artery, Facial artery, Occipital artery, Posterior auricular artery, Maxillary artery, and Superficial temporal artery. The maxillary and superficial temporal are the terminal branches."
+  },
+  {
+    "id": 6,
+    "category": "Physiology",
+    "question": "How does the renin-angiotensin-aldosterone system (RAAS) regulate blood pressure?",
+    "finetuned_answer": "The RAAS is activated when renal perfusion decreases or sympathetic stimulation occurs. Juxtaglomerular cells release renin, which converts angiotensinogen (from the liver) to angiotensin I. ACE (primarily in pulmonary endothelium) converts angiotensin I to angiotensin II. Angiotensin II causes systemic vasoconstriction (raising blood pressure directly), stimulates aldosterone release from the adrenal cortex (promoting Na+ and water retention), stimulates ADH secretion, and promotes thirst."
+  },
+  {
+    "id": 7,
+    "category": "Microbiology",
+    "question": "What is the difference between gram-positive and gram-negative bacteria?",
+    "finetuned_answer": "Gram-positive bacteria have a thick peptidoglycan cell wall (20-80nm) that retains crystal violet stain, appearing purple on Gram staining. They contain teichoic acids and lipoteichoic acids. Gram-negative bacteria have a thin peptidoglycan layer (1-7nm) surrounded by an outer membrane containing lipopolysaccharide (LPS/endotoxin). They appear pink after safranin counterstaining. The LPS in gram-negative bacteria can trigger severe inflammatory responses (septic shock). The periplasmic space in gram-negative bacteria may contain beta-lactamases conferring antibiotic resistance."
+  },
+  {
+    "id": 8,
+    "category": "Biochemistry",
+    "question": "What are the key enzymes in glycolysis and which are rate-limiting?",
+    "finetuned_answer": "Glycolysis has three irreversible rate-limiting enzymes: (1) Hexokinase/Glucokinase: phosphorylates glucose to glucose-6-phosphate (first committed step). Glucokinase (liver) has a higher Km and is induced by insulin. (2) Phosphofructokinase-1 (PFK-1): the primary rate-limiting enzyme, converts fructose-6-phosphate to fructose-1,6-bisphosphate. Activated by AMP and fructose-2,6-bisphosphate; inhibited by ATP and citrate. (3) Pyruvate kinase: converts phosphoenolpyruvate to pyruvate, generating ATP via substrate-level phosphorylation."
+  },
+  {
+    "id": 9,
+    "category": "Surgery",
+    "question": "What are the signs of peritonitis on physical examination?",
+    "finetuned_answer": "Peritonitis presents with: diffuse abdominal tenderness with guarding (voluntary and involuntary), rebound tenderness (pain worsens upon release of pressure), abdominal rigidity ('board-like' abdomen), decreased or absent bowel sounds (paralytic ileus), fever and tachycardia, and the patient typically lies still (movement worsens pain, unlike colicky pain where patients are restless). Percussion tenderness is also a reliable sign. The abdomen may be distended with shifting dullness if ascites is present."
+  },
+  {
+    "id": 10,
+    "category": "Internal Medicine",
+    "question": "What is the approach to interpreting arterial blood gases (ABGs)?",
+    "finetuned_answer": "ABG interpretation follows a systematic approach: (1) Assess pH: <7.35 = acidosis, >7.45 = alkalosis. (2) Determine primary disorder: check PaCO2 (respiratory component, normal 35-45 mmHg) and HCO3 (metabolic component, normal 22-26 mEq/L). (3) If PaCO2 and pH change in opposite directions = respiratory disorder. If HCO3 and pH change in same direction = metabolic disorder. (4) Calculate expected compensation using Winter's formula (metabolic acidosis) or known compensation rules. (5) For metabolic acidosis, calculate anion gap (Na - Cl - HCO3, normal 8-12). If elevated, calculate delta-delta ratio."
+  },
+  {
+    "id": 11,
+    "category": "Pharmacology",
+    "question": "What are the different classes of diuretics and their mechanisms?",
+    "finetuned_answer": "Major diuretic classes: (1) Loop diuretics (furosemide): inhibit Na-K-2Cl cotransporter in thick ascending limb of Henle. Most potent diuretics. Risk: hypokalemia, ototoxicity. (2) Thiazides (hydrochlorothiazide): inhibit Na-Cl cotransporter in distal convoluted tubule. Used for hypertension. Risk: hypokalemia, hyperuricemia, hyperglycemia. (3) Potassium-sparing: spironolactone (aldosterone antagonist) and amiloride/triamterene (block ENaC in collecting duct). (4) Carbonic anhydrase inhibitors (acetazolamide): inhibit HCO3 reabsorption in proximal tubule. Used for altitude sickness, glaucoma. (5) Osmotic diuretics (mannitol): increase tubular osmolarity, used for cerebral edema."
+  },
+  {
+    "id": 12,
+    "category": "Pediatrics",
+    "question": "What are the APGAR score components and scoring?",
+    "finetuned_answer": "The APGAR score is assessed at 1 and 5 minutes after birth, evaluating five components (0-2 points each): Appearance (skin color): blue/pale=0, body pink/extremities blue=1, completely pink=2. Pulse (heart rate): absent=0, <100 bpm=1, >=100 bpm=2. Grimace (reflex irritability): no response=0, grimace=1, cry/active withdrawal=2. Activity (muscle tone): limp=0, some flexion=1, active motion=2. Respiration: absent=0, weak/irregular=1, strong cry=2. Total score: 7-10 normal, 4-6 moderately depressed, 0-3 severely depressed requiring immediate resuscitation."
+  }
+]
